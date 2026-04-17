@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.git/
+.DS_Store
+
+# Cho phép .env.local để Railway có thể nhận API Key nếu bạn dùng railway up
+# Tuy nhiên, khuyến khích cài đặt Variable trực tiếp trên giao diện Railway Dashboard
+!.env
+!.env.local
+!.env.example
